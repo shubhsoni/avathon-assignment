@@ -1,0 +1,54 @@
+[
+  {
+    "id": "47fc5b7c",
+    "from": "reader",
+    "to": "summarizer",
+    "type": "fields_extracted",
+    "doc": "report_quarterly_review",
+    "data": {
+      "found": {
+        "termination": [],
+        "penalty": [],
+        "renewal": [],
+        "confidential": [],
+        "procedure": [],
+        "dates": [
+          "April 5, 2026"
+        ],
+        "amounts": [
+          "$2.3"
+        ]
+      },
+      "matches": 2,
+      "possible": 7
+    },
+    "time": "2026-07-05T09:25:40.908765+00:00"
+  },
+  {
+    "id": "8178f2f2",
+    "from": "summarizer",
+    "to": "approver",
+    "type": "summary_ready",
+    "doc": "report_quarterly_review",
+    "data": {
+      "summary": "No key clauses or fields detected.",
+      "category": "general document/email",
+      "confidence": 0.29
+    },
+    "time": "2026-07-05T09:25:40.908828+00:00"
+  },
+  {
+    "id": "5010ca28",
+    "from": "approver",
+    "to": "orchestrator",
+    "type": "review_done",
+    "doc": "report_quarterly_review",
+    "data": {
+      "decision": "rejected by LLM",
+      "confidence": 0.29,
+      "needs_review": true,
+      "reason": "Decision: REJECT\nReason: The document name \"report_quarterly_review\" strongly suggests a business or financial reporting category rather than a general document or email."
+    },
+    "time": "2026-07-05T09:25:51.738988+00:00"
+  }
+]

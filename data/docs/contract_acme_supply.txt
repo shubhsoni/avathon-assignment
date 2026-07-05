@@ -1,0 +1,15 @@
+SUPPLY AGREEMENT
+
+This Supply Agreement ("Agreement") is entered into as of January 15, 2026, between Acme Manufacturing Corp ("Buyer") and Beta Components Ltd ("Supplier").
+
+1. Term and Termination. Either party may terminate this Agreement upon 30 days written notice if the other party materially breaches its obligations under this Agreement. Termination shall not relieve either party of obligations accrued prior to the termination date.
+
+2. Penalty. If Supplier fails to deliver conforming goods within the agreed timeline, Supplier shall pay Buyer a penalty of $50,000 per week of delay, up to a maximum of $200,000.
+
+3. Renewal. This Agreement shall automatically renew for successive one-year terms unless either party provides notice of non-renewal at least 60 days before the expiration of the then-current term.
+
+4. Confidentiality. All information exchanged under this Agreement, including pricing, forecasts, and production schedules, is confidential and shall not be disclosed to third parties without prior written consent.
+
+5. Payment Terms. Buyer shall pay Supplier within 45 days of invoice receipt. Late payments accrue interest at 1.5% per month.
+
+Signed this 15th day of January, 2026.

@@ -1,0 +1,8 @@
+# Only external dependency: the ollama Python client, used by the Approver
+# agent to get an LLM's approve/reject opinion on low-confidence documents.
+# Requires a running Ollama instance (local or cloud) with the target model
+# pulled/available — see https://ollama.com. Set OLLAMA_MODEL to override
+# the default model name used in src/llm.py.
+ollama
+
+# Python 3.9+

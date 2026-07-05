@@ -1,0 +1,63 @@
+[
+  {
+    "id": "96cb643a",
+    "from": "reader",
+    "to": "summarizer",
+    "type": "fields_extracted",
+    "doc": "sop_incident_response",
+    "data": {
+      "found": {
+        "termination": [],
+        "penalty": [],
+        "renewal": [],
+        "confidential": [
+          "STANDARD OPERATING PROCEDURE: INCIDENT RESPONSE\n\nEffective March 1, 2026."
+        ],
+        "procedure": [
+          "STANDARD OPERATING PROCEDURE: INCIDENT RESPONSE\n\nEffective March 1, 2026.",
+          "Purpose: This procedure defines the steps operations staff must follow when a production incident is detected.",
+          "Step 1: On-call engineer acknowledges the alert within 5 minutes.",
+          "Step 2: Engineer classifies severity (P1-P4) following the incident procedure checklist.",
+          "Step 3: For P1/P2 incidents, engineer must escalate to the on-call manager immediately.",
+          "Step 4: Engineer documents all actions taken in the incident log.",
+          "Step 5: Once resolved, a post-incident review is scheduled within 3 business days.",
+          "This procedure applies to all production systems and must be reviewed annually by the Operations team."
+        ],
+        "dates": [
+          "March 1, 2026"
+        ],
+        "amounts": []
+      },
+      "matches": 3,
+      "possible": 7
+    },
+    "time": "2026-07-05T09:25:51.741040+00:00"
+  },
+  {
+    "id": "1c38d248",
+    "from": "summarizer",
+    "to": "approver",
+    "type": "summary_ready",
+    "doc": "sop_incident_response",
+    "data": {
+      "summary": "STANDARD OPERATING PROCEDURE: INCIDENT RESPONSE\n\nEffective March 1, 2026. STANDARD OPERATING PROCEDURE: INCIDENT RESPONSE\n\nEffective March 1, 2026.",
+      "category": "operational SOP",
+      "confidence": 0.43
+    },
+    "time": "2026-07-05T09:25:51.741107+00:00"
+  },
+  {
+    "id": "4d677157",
+    "from": "approver",
+    "to": "orchestrator",
+    "type": "review_done",
+    "doc": "sop_incident_response",
+    "data": {
+      "decision": "approved by LLM",
+      "confidence": 0.43,
+      "needs_review": true,
+      "reason": "Decision: APPROVE\nReason: The document title and extracted summary explicitly state it is a \"STANDARD OPERATING PROCEDURE\" for \"INCIDENT RESPONSE,\" which aligns perfectly with the operational SOP category."
+    },
+    "time": "2026-07-05T09:25:52.925898+00:00"
+  }
+]

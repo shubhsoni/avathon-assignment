@@ -1,0 +1,13 @@
+STANDARD OPERATING PROCEDURE: INCIDENT RESPONSE
+
+Effective March 1, 2026. Department: IT Operations.
+
+Purpose: This procedure defines the steps operations staff must follow when a production incident is detected.
+
+Step 1: On-call engineer acknowledges the alert within 5 minutes.
+Step 2: Engineer classifies severity (P1-P4) following the incident procedure checklist.
+Step 3: For P1/P2 incidents, engineer must escalate to the on-call manager immediately.
+Step 4: Engineer documents all actions taken in the incident log.
+Step 5: Once resolved, a post-incident review is scheduled within 3 business days.
+
+This procedure applies to all production systems and must be reviewed annually by the Operations team.

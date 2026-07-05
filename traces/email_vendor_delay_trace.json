@@ -1,0 +1,54 @@
+[
+  {
+    "id": "69d5abfb",
+    "from": "reader",
+    "to": "summarizer",
+    "type": "fields_extracted",
+    "doc": "email_vendor_delay",
+    "data": {
+      "found": {
+        "termination": [],
+        "penalty": [],
+        "renewal": [],
+        "confidential": [],
+        "procedure": [],
+        "dates": [
+          "April 22, 2026"
+        ],
+        "amounts": [
+          "$15,000"
+        ]
+      },
+      "matches": 2,
+      "possible": 7
+    },
+    "time": "2026-07-05T09:25:40.208558+00:00"
+  },
+  {
+    "id": "dbec3b9a",
+    "from": "summarizer",
+    "to": "approver",
+    "type": "summary_ready",
+    "doc": "email_vendor_delay",
+    "data": {
+      "summary": "No key clauses or fields detected.",
+      "category": "general document/email",
+      "confidence": 0.29
+    },
+    "time": "2026-07-05T09:25:40.208610+00:00"
+  },
+  {
+    "id": "e7f22d0a",
+    "from": "approver",
+    "to": "orchestrator",
+    "type": "review_done",
+    "doc": "email_vendor_delay",
+    "data": {
+      "decision": "rejected by LLM",
+      "confidence": 0.29,
+      "needs_review": true,
+      "reason": "Decision: REJECT\nReason: The document name indicates a specific business context (vendor delay) that suggests a more precise category than \"general document.\""
+    },
+    "time": "2026-07-05T09:25:40.906957+00:00"
+  }
+]
